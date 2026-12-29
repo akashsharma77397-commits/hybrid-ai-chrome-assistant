@@ -32,5 +32,3 @@ Thumbs.db
 # Local/private material
 private/
 secrets/
-docs/screenshots/*
-!docs/screenshots/.gitkeep
