@@ -163,26 +163,26 @@ The tests mock Gemini and Ollama; they do not need API keys, a running Ollama in
 
 ## 📸 Screenshots
 
-### Ai Assistant Main menu
-![Ai Assistant Main menu](docs/screenshots/Screenshot 2026-12-30 001245.png)
+### AI Assistant Main Menu
+![Main Menu](docs/screenshots/Screenshot%202026-12-30%20001245.png)
 
 ### Gemini Online Mode
-![Gemini Online](docs/screenshots/Screenshot 2026-12-30 001316.png)
+![Gemini Online](docs/screenshots/Screenshot%202026-12-30%20001316.png)
 
 ### Ollama Offline Mode
-![Ollama Offline](docs/screenshots/Screenshot 2026-12-30 001602.png)
+![Ollama Offline](docs/screenshots/Screenshot%202026-12-30%20001602.png)
 
 ### Extension Settings
-![Extension Settings](docs/screenshots/Screenshot 2026-12-30 001755.png)
+![Settings](docs/screenshots/Screenshot%202026-12-30%20001755.png)
 
 ### Code Explanation
-![Code Explanation](docs/screenshots/Screenshot 2026-12-30 002221.png)
+![Code Explanation](docs/screenshots/Screenshot%202026-12-30%20002221.png)
 
 ### Follow-up Conversation
-![Follow-up Conversation](docs/screenshots/Screenshot 2026-12-30 005051.png)
+![Follow-up](docs/screenshots/Screenshot%202026-12-30%20005051.png)
 
-### Both Version V2 and V3
-![Both Version V2 and V3](docs/screenshots/Screenshot 2026-12-30 002839.png)
+### Version 2 and Version 3
+![Version Comparison](docs/screenshots/Screenshot%202026-12-30%20002839.png)
 
 ## Roadmap
 
