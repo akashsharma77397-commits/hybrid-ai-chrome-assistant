@@ -159,8 +159,6 @@ The tests mock Gemini and Ollama; they do not need API keys, a running Ollama in
 - **v2 backend error:** start `app.py`, use the matching pairing token, and check that port 5000 is free.
 - **After source changes:** click Reload on `chrome://extensions` and refresh the webpage.
 
-## Screenshots
-
 ## 📸 Screenshots
 
 ### AI Assistant Main Menu
@@ -193,7 +191,7 @@ The tests mock Gemini and Ollama; they do not need API keys, a running Ollama in
 
 ## License
 
-No license has been added because a license choice was not authorized in the supplied request. Choose and add a license before presenting the repository as open source.
+This project is licensed under the [MIT License](LICENSE).
 
 ## Author
 
