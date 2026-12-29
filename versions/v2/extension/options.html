@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>AI Assistant settings</title><link rel="stylesheet" href="options.css"></head>
+<body>
+<main>
+  <h1>AI Assistant settings</h1>
+  <p>Pair this extension with the backend running on your computer.</p>
+  <form id="settings">
+    <label for="token">Backend pairing token</label>
+    <input id="token" type="password" autocomplete="off" required>
+    <label for="mode">Model mode</label>
+    <select id="mode">
+      <option value="auto">Automatic · Gemini with local fallback</option>
+      <option value="gemini">Gemini only</option>
+      <option value="local">Local only · Ollama</option>
+    </select>
+    <p>Automatic and Gemini modes send selected text to Google when using Gemini. Choose Local only to keep requests on your computer.</p>
+    <button type="submit">Save settings</button>
+    <button type="button" id="test">Test backend</button>
+  </form>
+  <p id="status" role="status"></p>
+</main>
+<script src="options.js"></script>
+</body>
+</html>

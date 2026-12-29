@@ -1,0 +1,36 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Local source archives and preserved input copies
+*.zip
+AI-Chrome-Assistant-v2/
+AI-Chrome-Assistant-v3/
+AI-chrome-assistant/
+
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local/private material
+private/
+secrets/
+docs/screenshots/*
+!docs/screenshots/.gitkeep
