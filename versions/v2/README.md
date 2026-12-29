@@ -9,8 +9,9 @@ See the [repository README](../../README.md) for Windows installation, routing b
 - `extension/` — Manifest V3 Chrome extension
 - `backend/` — Flask app, configuration helper, requirements, and mocked unit tests
 
-Run backend tests from this directory after installing dependencies:
+Run backend tests after installing dependencies:
 
 ```powershell
-..\..\versions\v2\backend\.venv\Scripts\python.exe -m unittest -v
+cd backend
+.\.venv\Scripts\python.exe -m unittest -v
 ```
